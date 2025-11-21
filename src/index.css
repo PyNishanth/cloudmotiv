@@ -1,0 +1,34 @@
+:root {
+  --bg: #ffffff;
+  --text: #213547;
+  --muted: #666e75;
+  --surface: #ffffff;
+  --border: #e6e8eb;
+  --primary: #0a66c2;
+}
+
+/* dark class toggled on documentElement for theme */
+.dark {
+  --bg: #121214;
+  --text: #e6eef8;
+  --muted: #9aa4b2;
+  --surface: #1a1a1a;
+  --border: #2a2a2a;
+  --primary: #6aa8ff;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-width: 320px;
+}
+
+a { color: var(--primary); font-weight:500; }
+
+button { font-family: inherit; }
+
